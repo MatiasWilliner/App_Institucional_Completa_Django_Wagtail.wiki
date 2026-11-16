@@ -1,16 +1,17 @@
 # Ejemplo de una aplicación web institucional con Wagtail
 
-Aplicación web desarrollada con Django, utilizando Wagtail como sistema de gestión de contenidos (CMS). La aplicación se encuentra estructurada en cuatro aplicaciones internas, cada una orientada a un conjunto específico de funcionalidades.
+## Descripción y objetivos del proyecto
 
-La aplicación de novedades contiene todas las funcionalidades, vistas y templates relacionadas con las noticias y eventos de la aplicación.
+Aplicación web institucional desarrollada con Django, utilizando Wagtail como sistema de gestión de contenidos (CMS). El proyecto tiene como objetivo proporcionar un sitio web que permita publicar y administrar información institucional, noticias, eventos y actividades, además de ofrecer canales de comunicación con los usuarios.
 
-La aplicación de trabajo contiene las funcionalidades, vistas y templates relacionadas con las áreas de trabajo y los talleres.
+La aplicación se encuentra estructurada en cuatro aplicaciones internas de Django, cada una orientada a un conjunto específico de funcionalidades:
 
-La aplicación de contacto contiene la funcionalidad relacionada con el formulario de contacto y el envío de correos electrónicos. También incluye los templates necesarios para la visualización y utilización del formulario por parte de los usuarios.
+- Novedades: contiene las funcionalidades, vistas y plantillas relacionadas con la publicación y visualización de noticias y eventos.
+- Trabajo: reúne las funcionalidades, vistas y plantillas correspondientes a las áreas de trabajo y los talleres.
+- Contacto: implementa el formulario de contacto y el envío de correos electrónicos, junto con las plantillas necesarias para su visualización y utilización.
+- General: contiene las funcionalidades, vistas y plantillas correspondientes a las páginas generales del sitio, como la página de inicio, la sección Nuestra Historia y otras páginas de contenido institucional.
 
-La aplicación general contiene las funcionalidades, vistas y templates correspondientes a las páginas generales del sitio, como la página de inicio, la sección de nuestra historia y otras páginas de contenido general.
-
-El contenido editable de las distintas aplicaciones se gestiona mediante Wagtail, que proporciona el panel de administración y las herramientas necesarias para crear, modificar, publicar y organizar el contenido del sitio. Por otra parte, el panel de administración de Django se utiliza para la gestión de los usuarios y otros elementos propios de la administración interna de la aplicación.
+La gestión del contenido editable del sitio se realiza mediante Wagtail, que proporciona un panel de administración y herramientas para crear, modificar, organizar y publicar contenidos. Por otra parte, el panel de administración de Django se utiliza para la gestión de usuarios y otros elementos propios de la administración interna de la aplicación.
 
 ## Tecnologías ustilizadas:
 
@@ -28,4 +29,8 @@ El contenido editable de las distintas aplicaciones se gestiona mediante Wagtail
 - CSS
 - Bootstrap
 - HTML
+
+### Testing
+- Pytest
+- Unittest
 
