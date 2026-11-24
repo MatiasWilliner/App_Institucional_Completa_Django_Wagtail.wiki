@@ -1,3 +1,9 @@
+## Arquitectura general
+
+La aplicación sigue una arquitectura monolítica modular, en la que los distintos componentes y funcionalidades se encuentran integrados dentro de un mismo proyecto Django.
+ 
+El sistema se organiza en aplicaciones independientes a nivel funcional, cada una con responsabilidades específicas. Sin embargo, todas comparten la estructura y configuración general del proyecto, formando parte de una única aplicación. Esta organización permite mantener una separación de responsabilidades entre los distintos módulos, facilitando el mantenimiento y la evolución del sistema sin necesidad de implementar servicios independientes.
+
 ## Organización del proyecto
 
 El proyecto se encuentra organizado en directorios que permiten separar las aplicaciones, los archivos de configuración y los recursos utilizados por la aplicación. La estructura general se puede dividir en las siguientes partes:
