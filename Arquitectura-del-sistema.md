@@ -4,6 +4,10 @@ La aplicación sigue una arquitectura monolítica modular, en la que los distint
  
 El sistema se organiza en aplicaciones independientes a nivel funcional, cada una con responsabilidades específicas. Sin embargo, todas comparten la estructura y configuración general del proyecto, formando parte de una única aplicación. Esta organización permite mantener una separación de responsabilidades entre los distintos módulos, facilitando el mantenimiento y la evolución del sistema sin necesidad de implementar servicios independientes.
 
+<p align=center>
+  <img width="800" height="500" alt="Arquitectura monolítica modular en Django" src="https://github.com/user-attachments/assets/e2e77191-b052-43c7-bf8b-695ce5af4157" />
+</p>
+
 ## Organización del proyecto
 
 El proyecto se encuentra organizado en directorios que permiten separar las aplicaciones, los archivos de configuración y los recursos utilizados por la aplicación. La estructura general se puede dividir en las siguientes partes:
@@ -13,6 +17,10 @@ El proyecto se encuentra organizado en directorios que permiten separar las apli
 - Media: directorio destinado al almacenamiento de archivos multimedia cargados desde el sistema, como imágenes.
 - Templates: contiene las plantillas generales utilizadas por el proyecto, incluyendo el archivo robots.txt.
 - Archivos de configuración y gestión: incluye archivos como manage.py, requirements.txt, pytest.ini y .gitignore, utilizados para la administración del proyecto, la gestión de dependencias, la configuración de pruebas y el control de versiones.
+
+<p align=center>
+  <img width="285" height="316" alt="organización de la aplicación" src="https://github.com/user-attachments/assets/64e6829a-9cb5-4f7f-8cc4-306cbabd470e" />
+</p>
 
 ## Aplicaciones Django
 
