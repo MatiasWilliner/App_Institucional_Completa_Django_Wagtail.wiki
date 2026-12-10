@@ -1,6 +1,6 @@
-## Funcionalidades para visitantes
+# Funcionalidades para visitantes
 
-### Navegación e información institucional
+## Navegación e información institucional
 
 El sitio cuenta con una barra de navegación que permite acceder a las distintas secciones y contenidos. Entre ellas se encuentran las páginas generales, como Inicio y Nuestra Historia, y otras secciones específicas, como Novedades, Trabajo y Contacto.
 
@@ -13,11 +13,11 @@ El sitio cuenta con una barra de navegación que permite acceder a las distintas
   <img width="500" height="800" alt="sobre_nosotros" src="https://github.com/user-attachments/assets/3e037dbe-7488-4e3c-8fbd-68b007e25074" />
 </p>
 
-### Consulta novedades
+## Consulta novedades
 
 La sección Novedades reúne las publicaciones relacionadas con noticias y eventos de la organización. Ambas secciones cuentan con listados de contenidos presentados mediante tarjetas (cards), que permiten visualizar información de cada publicación. Además, disponen de filtros para facilitar la búsqueda de contenidos y paginación para organizar la visualización de los resultados.
 
-#### Noticias
+### Noticias
 
 Se puede consultar el listado de noticias publicadas y acceder al detalle de cada una para visualizar su información completa. Además, desde la página de detalle es posible compartir el enlace de cada noticia a través de distintas redes sociales.
 
@@ -26,7 +26,7 @@ Se puede consultar el listado de noticias publicadas y acceder al detalle de cad
   <img width="600" height="700" alt="detalle_noticias" src="https://github.com/user-attachments/assets/d8dd9b75-93d8-4a44-94a4-93d97d9da5e1" />
 </p>
 
-#### Eventos
+### Eventos
 
 Se puede consultar el listado de eventos publicados y acceder a un calendario que permite visualizar las actividades programadas según sus fechas. Además, cada evento puede incluir un enlace de inscripción que permite acceder al formulario o plataforma correspondiente para registrarse.
 
@@ -37,11 +37,11 @@ Se puede consultar el listado de eventos publicados y acceder a un calendario qu
   <img width="600" height="450" alt="calendario" src="https://github.com/user-attachments/assets/5a6e5122-d094-4c11-8ed2-cfa41c5afa63" />
 </p>
 
-### Consulta actividades de la organización
+## Consulta actividades de la organización
 
 La sección Trabajo reúne los contenidos relacionados con las áreas de trabajo de la organización y los talleres que se desarrollan. Ambas secciones cuentan con listados de contenidos presentados mediante tarjetas (cards), que permiten visualizar información resumida de cada elemento. Además, disponen de filtros para facilitar la búsqueda de contenidos y paginación para organizar la visualización de los resultados.
 
-#### Áreas de trabajo
+### Áreas de trabajo
 
 Se puede consultar el listado de áreas de trabajo de la organización y acceder a información sobre cada una de ellas para conocer sus objetivos y actividades.
 
@@ -49,7 +49,7 @@ Se puede consultar el listado de áreas de trabajo de la organización y acceder
   <img width="600" height="450" alt="index_page_areas" src="https://github.com/user-attachments/assets/7cc3f502-2704-4e68-9aef-8c4ccef2ce94" />
 </p>
 
-#### Talleres
+### Talleres
 
 Se puede consultar el listado de talleres y acceder al detalle de cada uno para visualizar su información completa. Además, desde la página de detalle es posible compartir el enlace de cada taller a través de distintas redes sociales y acceder a un enlace de inscripción cuando se encuentra disponible.
 
@@ -57,13 +57,13 @@ Se puede consultar el listado de talleres y acceder al detalle de cada uno para 
   <img width="600" height="600" alt="index_page_talleres" src="https://github.com/user-attachments/assets/c12a63a8-801d-4b4a-9d40-0ec3273eda73" />
 </p>
 
-### Contactar con la organización
+## Contactar con la organización
 
 Esta sección permite consultar los datos de contacto de la organización y acceder a un formulario para enviar consultas por correo electrónico. El formulario incorpora Google reCAPTCHA como mecanismo de protección frente a envíos automatizados y mensajes no deseados (spam).
 
-## Funcionalidades para administración
+# Funcionalidades para administración
 
-### Gestión de contenidos mediante Wagtail
+## Gestión de contenidos mediante Wagtail
 
 Para lo que es la gestión del contenido dinámico se utiliza wagtail. Para que se tenga una relación con el estilo elegido para la organización, se personalizaron todas las secciones mas utilizadas con los colores y estilos usados en otras partes de la organización.
 
@@ -71,7 +71,7 @@ Para lo que es la gestión del contenido dinámico se utiliza wagtail. Para que 
   <img width="768" height="472" alt="admin_wagtail" src="https://github.com/user-attachments/assets/1d7ab691-be72-4750-8232-42ae55723c59" />
 </p>
 
-#### Panel de administración y secciones generales
+### Panel de administración y secciones generales
 
 El panel de administración de Wagtail permite acceder a las distintas herramientas y secciones destinadas a la gestión de contenidos del sitio. Además, se incorporaron personalizaciones para facilitar su utilización, incluyendo secciones específicas que funcionan como accesos directos a los distintos tipos de contenidos y permiten visualizar la cantidad de elementos cargados en cada uno.
 También se realizaron modificaciones en la apariencia de algunas secciones y elementos del panel, adaptando su presentación a las necesidades del sistema.
@@ -82,7 +82,7 @@ También se realizaron modificaciones en la apariencia de algunas secciones y el
 </p>
 
 <p align="center">
-  <img width="800" height="400" alt="menu_wagtail" src="https://github.com/user-attachments/assets/9ccfef3a-24de-4281-8b29-b9cc0f037ab0" />
+  <img width="600" height="300" alt="menu_wagtail" src="https://github.com/user-attachments/assets/9ccfef3a-24de-4281-8b29-b9cc0f037ab0" />
 </p>
 
 <p align="center">
@@ -90,7 +90,7 @@ También se realizaron modificaciones en la apariencia de algunas secciones y el
   <img width="600" height="300" alt="menu_wagtail_2" src="https://github.com/user-attachments/assets/46ac1e48-0679-40ed-bf12-60dd325a7f5e" />
 </p>
 
-#### Creación de contenidos
+### Creación de contenidos
 
 Permite crear y cargar nuevos contenidos en las distintas secciones del sitio, como noticias, eventos, áreas de trabajo y talleres. Según el tipo de contenido, se pueden completar los campos correspondientes, incorporar imágenes y configurar la información necesaria.
 
@@ -98,7 +98,7 @@ Permite crear y cargar nuevos contenidos en las distintas secciones del sitio, c
   <img width="650" height="300" alt="menu_administración_noticias" src="https://github.com/user-attachments/assets/78b7f8cc-13ef-473f-b93e-452e7fb02032" />
 </p>
 
-#### Edición de contenidos
+### Edición de contenidos
 
 Permite modificar los contenidos existentes, actualizar su información, reemplazar imágenes y realizar otros cambios necesarios para mantener actualizado el sitio.
 
@@ -106,11 +106,11 @@ Permite modificar los contenidos existentes, actualizar su información, reempla
   <img width="650" height="300" alt="panel_edición_noticia" src="https://github.com/user-attachments/assets/647cd5fa-251f-4ee1-95de-07cb4eed78f9" />
 </p>
 
-#### Eliminación de contenidos
+### Eliminación de contenidos
 
 Permite eliminar contenidos que ya no se necesitan o que dejaron de estar vigentes, como noticias, eventos, áreas de trabajo y talleres.
 
-### Administración de usuarios y elementos internos
+## Administración de usuarios y elementos internos
 
 Esta sección permite acceder a las herramientas destinadas a la administración de usuarios y permisos del sistema mediante el panel de administración de Django.
 
@@ -118,11 +118,11 @@ Esta sección permite acceder a las herramientas destinadas a la administración
   <img width="600" height="400" alt="admin_django" src="https://github.com/user-attachments/assets/470e0edb-d089-4cd3-81ad-5e3a1097d45c" />
 </p>
 
-#### Panel de administración y secciones generales
+### Panel de administración y secciones generales
 
 El panel proporciona acceso a las distintas secciones de gestión interna. Se realizaron ajustes en su configuración y apariencia con el objetivo de simplificar la interfaz y facilitar el acceso a las opciones disponibles.
 
-#### Gestión de usuarios
+### Gestión de usuarios
 
 La creación, modificación y eliminación de usuarios se realiza utilizando las funcionalidades proporcionadas por Django Admin. Además, se dispone de opciones para administrar los permisos y roles de los usuarios.
 
