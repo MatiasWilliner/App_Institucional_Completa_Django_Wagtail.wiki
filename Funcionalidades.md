@@ -32,7 +32,8 @@ Se puede consultar el listado de eventos publicados y acceder a un calendario qu
 
 <p align="center">
   <img width="600" height="800" alt="index_page_eventos" src="https://github.com/user-attachments/assets/d9275495-c315-45dd-8b75-68ef183a5346" />
-  </p>
+</p>
+
 <p align="center">
   <img width="600" height="450" alt="calendario" src="https://github.com/user-attachments/assets/5a6e5122-d094-4c11-8ed2-cfa41c5afa63" />
 </p>
@@ -54,7 +55,7 @@ Se puede consultar el listado de áreas de trabajo de la organización y acceder
 Se puede consultar el listado de talleres y acceder al detalle de cada uno para visualizar su información completa. Además, desde la página de detalle es posible compartir el enlace de cada taller a través de distintas redes sociales y acceder a un enlace de inscripción cuando se encuentra disponible.
 
 <p align="center">
-  <img width="600" height="600" alt="index_page_talleres" src="https://github.com/user-attachments/assets/c12a63a8-801d-4b4a-9d40-0ec3273eda73" />
+  <img width="600" height="450" alt="index_page_talleres" src="https://github.com/user-attachments/assets/c12a63a8-801d-4b4a-9d40-0ec3273eda73" />
 </p>
 
 ## Contactar con la organización
